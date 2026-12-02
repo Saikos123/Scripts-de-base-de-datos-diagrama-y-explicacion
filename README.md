@@ -42,7 +42,7 @@ compatibilidad para una versión anterior, mientras que el `script.sql` vigente
 ya define clientes, contactos, cuentas bancarias, devoluciones y la vista de
 stock despachable.
 
-El usuario informó que ejecutó `script.sql`, la migración de solicitudes/acuses
+se ejecutó `script.sql`, la migración de solicitudes/acuses
 y la corrección del orden despacho-acuse en Supabase. También se confirmó en
 capturas que el bucket `acuse-recepcion` es privado y que RLS está desactivado
 en las tablas de `public`. Esto documenta el estado informado; no equivale a
