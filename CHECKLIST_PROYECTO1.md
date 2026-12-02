@@ -6,7 +6,7 @@
 consideran requisitos adicionales de reservas generales o inventario físico
 tomados de otros documentos.
 
-> **Importante:** el usuario confirma que ejecutó `script.sql`, las migraciones
+> **Importante:** se confirma que se ejecutó `script.sql`, las migraciones
 > de solicitudes/acuses y la corrección del orden despacho-acuse en Supabase.
 > Las capturas compartidas confirman el bucket privado, RLS desactivado en
 > `public` y permisos SQL seleccionados. No hemos conectado ni probado el
